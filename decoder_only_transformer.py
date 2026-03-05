@@ -12,7 +12,7 @@ import torch.nn.functional as F
 from torch.optim import Adam
 from torch.utils.data import TensorDataset, DataLoader
 
-"""# 1. Training components"""
+"""# 1. Training components token"""
 
 token_to_id = {
     'what' : 0,
